@@ -10,13 +10,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&color=8A2BE2&width=800&height=170&duration=1800&pause=400&multiline=true&repeat=false&lines=%24+cat+technologies.txt;%3E+Languages%3A++C%23%2C+Go%2C+Python%2C+TypeScript%2C+JavaScript;%3E+Frameworks%3A+.NET%2C+ASP.NET+Core;%3E+Databases%3A++PostgreSQL%2C+MongoDB%2C+Redis;%3E+AI+Tools%3A+++Claude+Code%2C+Codex%2C+OpenCode;%3E+Tools%3A++++++Docker%2C+Git" alt="Tech Stack CLI" />
   </a><br/><br/>
 
-  <!-- ==================== CLI SECTION 2: LIVE STATS ==================== -->
+  <!-- ==================== CLI SECTION 2: EDUCATION ==================== -->
   <a href="https://github.com/hereexe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&color=8A2BE2&width=800&height=30&duration=1800&pause=400&multiline=false&repeat=false&lines=%24+cat+language_stats.txt" alt="Stats Command CLI" />
-  </a><br/>
-  <!-- Живая статистика -->
-  <a href="https://github.com/hereexe">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hereexe&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&text_color=8A2BE2&icon_color=8A2BE2&hide_title=true&hide_progress=false&card_width=600&count_private=true&include_all_commits=true" alt="Live Languages Stats" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&color=8A2BE2&width=800&height=140&duration=1800&pause=400&multiline=true&repeat=false&lines=%24+cat+education.txt;%3E+University%3A+Ural+Federal+University+(UrFU);%3E+Major%3A++++++Fundamental+Informatics+and+Information+Technologies+(FIIT);%3E+Courses%3A++++Algorithms+and+Data+Structures+by+T-Education" alt="Education CLI" />
   </a><br/><br/>
 
   <!-- ==================== CLI SECTION 3: CONTACTS ==================== -->
