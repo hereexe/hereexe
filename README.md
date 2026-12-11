@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/blackhole-dither.gif" alt="Gargantua — Bayer 8x8 Pixel Dithered Animation" width="100%" />
+  <img src="./assets/gargantua-clawd.gif" alt="Gargantua & Clawd — Bayer 8x8 Pixel Dithered Animation" width="100%" />
 
   <br/>
 
