@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 556" width="820" height="556" role="img" aria-label="macOS Terminal - Ravil, Backend Engineer">
+  <defs>
+    <filter id="window-shadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#05040A" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="titlebar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#272436"/>
+      <stop offset="100%" stop-color="#1E1C2B"/>
+    </linearGradient>
+    <clipPath id="window-clip">
+      <rect x="16" y="12" width="788" height="524" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, 'Courier New', monospace;
+      font-size: 13.5px;
+    }
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #8D87A6;
+    }
+    .prompt-dir { fill: #34D399; font-weight: 600; }
+    .prompt-sym { fill: #A855F7; font-weight: 700; }
+    .cmd { fill: #F4F3F8; font-weight: 600; }
+    .key { fill: #C084FC; font-weight: 600; }
+    .val { fill: #E4E2EC; }
+    .val-dim { fill: #9D97B5; }
+    .accent-name { fill: #F4F3F8; font-weight: 700; }
+    .accent-role { fill: #A855F7; font-weight: 600; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .b1 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.05s forwards; }
+    .b2 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.18s forwards; }
+    .b3 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.34s forwards; }
+    .b4 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.50s forwards; }
+    .b5 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.66s forwards; }
+    .b6 { opacity: 0; animation: fadeSlide 0.25s ease-out 0.80s forwards; }
+    .cursor { fill: #A855F7; animation: blink 1.1s steps(1) infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .b1, .b2, .b3, .b4, .b5, .b6 { opacity: 1; animation: none; }
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <!-- Window Frame with Drop Shadow -->
+  <g filter="url(#window-shadow)">
+    <g clip-path="url(#window-clip)">
+      <!-- Terminal Background -->
+      <rect x="16" y="12" width="788" height="524" fill="#13111C"/>
+
+      <!-- macOS Title Bar -->
+      <rect x="16" y="12" width="788" height="38" fill="url(#titlebar-grad)"/>
+      <line x1="16" y1="50" x2="804" y2="50" stroke="#2E2B3F" stroke-width="1"/>
+
+      <!-- Traffic Lights -->
+      <circle cx="38" cy="31" r="6" fill="#FF5F56" stroke="#E0443E" stroke-width="0.6"/>
+      <circle cx="58" cy="31" r="6" fill="#FFBD2E" stroke="#DEA123" stroke-width="0.6"/>
+      <circle cx="78" cy="31" r="6" fill="#27C93F" stroke="#1AAB29" stroke-width="0.6"/>
+
+      <!-- Window Title -->
+      <text x="410" y="35" text-anchor="middle" class="title-text">ravil@macbook — -zsh — 96×32</text>
+    </g>
+
+    <!-- Crisp Outer Bezel -->
+    <rect x="16" y="12" width="788" height="524" rx="12" ry="12" fill="none" stroke="#322E45" stroke-width="1.2"/>
+  </g>
+
+  <!-- Terminal Content -->
+  <g class="mono" xml:space="preserve">
+    <!-- Section 1: whoami / role -->
+    <g class="b1">
+      <text x="42" y="84">
+        <tspan class="prompt-dir">~/hereexe</tspan><tspan class="prompt-sym"> ❯ </tspan><tspan class="cmd">whoami</tspan>
+      </text>
+      <text x="42" y="108">
+        <tspan class="accent-name">Ravil</tspan><tspan class="val-dim"> — </tspan><tspan class="accent-role">Backend Engineer</tspan>
+      </text>
+    </g>
+
+    <!-- Section 2: cat technologies.txt -->
+    <g class="b2">
+      <text x="42" y="148">
+        <tspan class="prompt-dir">~/hereexe</tspan><tspan class="prompt-sym"> ❯ </tspan><tspan class="cmd">cat technologies.txt</tspan>
+      </text>
+    </g>
+
+    <g class="b3">
+      <text x="42" y="174">
+        <tspan class="key">Languages</tspan><tspan x="152" class="val">C#, Go, Python, TypeScript, JavaScript</tspan>
+      </text>
+      <text x="42" y="198">
+        <tspan class="key">Frameworks</tspan><tspan x="152" class="val">.NET, ASP.NET Core</tspan>
+      </text>
+      <text x="42" y="222">
+        <tspan class="key">Databases</tspan><tspan x="152" class="val">PostgreSQL, MongoDB, Redis</tspan>
+      </text>
+      <text x="42" y="246">
+        <tspan class="key">AI Tools</tspan><tspan x="152" class="val">Claude Code, Codex, OpenCode</tspan>
+      </text>
+      <text x="42" y="270">
+        <tspan class="key">Tools</tspan><tspan x="152" class="val">Docker, Git</tspan>
+      </text>
+    </g>
+
+    <!-- Section 3: cat education.txt -->
+    <g class="b4">
+      <text x="42" y="310">
+        <tspan class="prompt-dir">~/hereexe</tspan><tspan class="prompt-sym"> ❯ </tspan><tspan class="cmd">cat education.txt</tspan>
+      </text>
+      <text x="42" y="336">
+        <tspan class="key">University</tspan><tspan x="152" class="val">Ural Federal University (UrFU)</tspan>
+      </text>
+      <text x="42" y="360">
+        <tspan class="key">Major</tspan><tspan x="152" class="val">Fundamental Informatics and Information Technologies (FIIT)</tspan>
+      </text>
+      <text x="42" y="384">
+        <tspan class="key">Courses</tspan><tspan x="152" class="val">Algorithms and Data Structures by T-Education</tspan>
+      </text>
+    </g>
+
+    <!-- Section 4: cat contacts.txt -->
+    <g class="b5">
+      <text x="42" y="424">
+        <tspan class="prompt-dir">~/hereexe</tspan><tspan class="prompt-sym"> ❯ </tspan><tspan class="cmd">cat contacts.txt</tspan>
+      </text>
+      <text x="42" y="450">
+        <tspan class="val-dim">LinkedIn · GitHub · Telegram  ↓</tspan>
+      </text>
+    </g>
+
+    <!-- Active Prompt with Blinking Cursor -->
+    <g class="b6">
+      <text x="42" y="492">
+        <tspan class="prompt-dir">~/hereexe</tspan><tspan class="prompt-sym"> ❯ </tspan><tspan class="cursor">█</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
