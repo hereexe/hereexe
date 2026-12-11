@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 40" width="136" height="40" role="img" aria-label="Telegram">
-  <rect x="0.75" y="0.75" width="134.5" height="38.5" rx="8" fill="#13111C" stroke="#322E45" stroke-width="1.2"/>
-  <!-- Telegram Icon -->
-  <g transform="translate(15, 11)" fill="#A855F7">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 42" width="144" height="42" role="img" aria-label="Telegram">
+  <defs>
+    <pattern id="btn-dither" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
+      <rect x="3" y="3" width="2" height="2" fill="#2A2740"/>
+    </pattern>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="40.5" rx="8" fill="#0B0B0D" stroke="#27272E" stroke-width="1.2"/>
+  <rect x="116" y="4" width="23" height="34" rx="5" fill="url(#btn-dither)"/>
+  <g transform="translate(16, 12)" fill="#A79BFF">
     <path d="M9 0a9 9 0 1 0 0 18A9 9 0 0 0 9 0zm4.42 6.15-1.48 6.97c-.11.49-.4.61-.81.38l-2.25-1.66-1.08 1.04c-.12.12-.22.22-.45.22l.16-2.29 4.17-3.77c.18-.16-.04-.25-.28-.09L6.29 10.2l-2.22-.69c-.48-.15-.49-.48.1-.71l8.67-3.34c.4-.15.75.09.58.69z"/>
   </g>
-  <text x="44" y="24.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E4E2EC">Telegram</text>
+  <text x="44" y="25.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#F2F0EA">Telegram</text>
 </svg>

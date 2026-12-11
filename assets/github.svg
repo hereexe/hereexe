@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 40" width="136" height="40" role="img" aria-label="GitHub">
-  <rect x="0.75" y="0.75" width="134.5" height="38.5" rx="8" fill="#13111C" stroke="#322E45" stroke-width="1.2"/>
-  <!-- GitHub Icon -->
-  <g transform="translate(17, 11)" fill="#A855F7">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 42" width="144" height="42" role="img" aria-label="GitHub">
+  <defs>
+    <pattern id="btn-dither" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
+      <rect x="3" y="3" width="2" height="2" fill="#2A2740"/>
+    </pattern>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="40.5" rx="8" fill="#0B0B0D" stroke="#27272E" stroke-width="1.2"/>
+  <rect x="116" y="4" width="23" height="34" rx="5" fill="url(#btn-dither)"/>
+  <g transform="translate(18, 12)" fill="#A79BFF">
     <path fill-rule="evenodd" clip-rule="evenodd" d="M9 0C4.03 0 0 4.03 0 9c0 3.98 2.58 7.35 6.16 8.54.45.08.61-.2.61-.43 0-.21-.01-.93-.01-1.69-2.26.42-2.85-.55-3.03-1.06-.1-.26-.54-1.06-.92-1.27-.31-.17-.76-.59-.01-.6.71-.01 1.21.65 1.38.92.81 1.36 2.1.98 2.62.74.08-.58.31-.98.57-1.2-2-.23-4.1-1-4.1-4.44 0-.98.35-1.79.92-2.42-.09-.23-.4-1.15.09-2.39 0 0 .75-.24 2.47.92a8.5 8.5 0 0 1 4.5 0c1.72-1.17 2.47-.92 2.47-.92.49 1.24.18 2.16.09 2.39.57.63.92 1.43.92 2.42 0 3.45-2.1 4.21-4.11 4.44.32.28.61.82.61 1.66 0 1.2-.01 2.17-.01 2.47 0 .24.16.52.62.43A9.01 9.01 0 0 0 18 9c0-4.97-4.03-9-9-9z"/>
   </g>
-  <text x="48" y="24.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E4E2EC">GitHub</text>
+  <text x="48" y="25.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#F2F0EA">GitHub</text>
 </svg>

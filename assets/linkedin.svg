@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 40" width="136" height="40" role="img" aria-label="LinkedIn">
-  <rect x="0.75" y="0.75" width="134.5" height="38.5" rx="8" fill="#13111C" stroke="#322E45" stroke-width="1.2"/>
-  <!-- LinkedIn Icon -->
-  <g transform="translate(15, 11)" fill="#A855F7">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 42" width="144" height="42" role="img" aria-label="LinkedIn">
+  <defs>
+    <pattern id="btn-dither" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
+      <rect x="3" y="3" width="2" height="2" fill="#2A2740"/>
+    </pattern>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="40.5" rx="8" fill="#0B0B0D" stroke="#27272E" stroke-width="1.2"/>
+  <rect x="116" y="4" width="23" height="34" rx="5" fill="url(#btn-dither)"/>
+  <g transform="translate(16, 12)" fill="#A79BFF">
     <path d="M16 0H2C.9 0 0 .9 0 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V2c0-1.1-.9-2-2-2zM5.35 15H2.68V6.75h2.67V15zM4.01 5.58a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1zM15 15h-2.67v-4.01c0-.96-.02-2.19-1.33-2.19-1.34 0-1.54 1.04-1.54 2.12V15H6.79V6.75h2.56v1.13h.04c.36-.68 1.23-1.39 2.53-1.39 2.71 0 3.08 1.78 3.08 4.1V15z"/>
   </g>
-  <text x="44" y="24.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E4E2EC">LinkedIn</text>
+  <text x="44" y="25.5" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#F2F0EA">LinkedIn</text>
 </svg>

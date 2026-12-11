@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="Technical Stack and Education Specification">
+  <defs>
+    <clipPath id="spec-clip">
+      <rect x="8" y="6" width="824" height="284" rx="10" ry="10"/>
+    </clipPath>
+    <filter id="spec-shadow" x="-3%" y="-4%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#040406" flood-opacity="0.32"/>
+    </filter>
+    <!-- 4x4 Bayer Dither Pattern -->
+    <pattern id="bayer-strip" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
+      <rect x="4" y="4" width="2" height="2" fill="#2A2740"/>
+      <rect x="4" y="0" width="2" height="2" fill="#181724"/>
+      <rect x="0" y="4" width="2" height="2" fill="#181724"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .hdr { font-size: 11px; font-weight: 600; letter-spacing: 1.8px; fill: #7C7A85; }
+    .lbl { font-size: 11.5px; font-weight: 600; fill: #A79BFF; }
+    .val { font-size: 13px; font-weight: 500; fill: #F2F0EA; }
+    .sub { font-size: 12px; font-weight: 400; fill: #A8A6B3; }
+  </style>
+
+  <g filter="url(#spec-shadow)">
+    <g clip-path="url(#spec-clip)">
+      <!-- Background -->
+      <rect x="8" y="6" width="824" height="284" fill="#0B0B0D"/>
+
+      <!-- Subtle Dithered Header Band -->
+      <rect x="8" y="6" width="824" height="36" fill="url(#bayer-strip)"/>
+      <line x1="8" y1="42" x2="832" y2="42" stroke="#27272E" stroke-width="1"/>
+
+      <!-- Column Divider -->
+      <line x1="486" y1="6" x2="486" y2="290" stroke="#27272E" stroke-width="1"/>
+
+      <!-- Left Header: STACK -->
+      <rect x="28" y="19" width="8" height="8" fill="#5B4DF0"/>
+      <text x="44" y="27.5" class="mono hdr">01 / STACK</text>
+
+      <!-- Right Header: EDUCATION -->
+      <rect x="508" y="19" width="8" height="8" fill="#5B4DF0"/>
+      <text x="524" y="27.5" class="mono hdr">02 / EDUCATION</text>
+
+      <!-- Left Column Rows -->
+      <!-- Row 1 -->
+      <text x="28" y="76" class="mono lbl">LANGUAGES</text>
+      <text x="154" y="76" class="mono val">C# · Go · Python · TypeScript · JS</text>
+      <line x1="28" y1="94" x2="466" y2="94" stroke="#1A1A22" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <text x="28" y="120" class="mono lbl">FRAMEWORKS</text>
+      <text x="154" y="120" class="mono val">.NET · ASP.NET Core</text>
+      <line x1="28" y1="138" x2="466" y2="138" stroke="#1A1A22" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <text x="28" y="164" class="mono lbl">DATABASES</text>
+      <text x="154" y="164" class="mono val">PostgreSQL · MongoDB · Redis</text>
+      <line x1="28" y1="182" x2="466" y2="182" stroke="#1A1A22" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <text x="28" y="208" class="mono lbl">AI TOOLING</text>
+      <text x="154" y="208" class="mono val">Claude Code · Codex · OpenCode</text>
+      <line x1="28" y1="226" x2="466" y2="226" stroke="#1A1A22" stroke-width="1"/>
+
+      <!-- Row 5 -->
+      <text x="28" y="254" class="mono lbl">TOOLS</text>
+      <text x="154" y="254" class="mono val">Docker · Git</text>
+
+      <!-- Right Column: Education -->
+      <text x="508" y="76" class="mono lbl">UNIVERSITY</text>
+      <text x="508" y="98" class="sans val">Ural Federal University (UrFU)</text>
+      <line x1="508" y1="114" x2="812" y2="114" stroke="#1A1A22" stroke-width="1"/>
+
+      <text x="508" y="138" class="mono lbl">MAJOR</text>
+      <text x="508" y="160" class="sans val">Fundamental Informatics &amp; IT (FIIT)</text>
+      <line x1="508" y1="176" x2="812" y2="176" stroke="#1A1A22" stroke-width="1"/>
+
+      <text x="508" y="200" class="mono lbl">COURSES</text>
+      <text x="508" y="222" class="sans val">Algorithms &amp; Data Structures</text>
+      <text x="508" y="240" class="mono sub">by T-Education</text>
+
+      <!-- Bottom-right Dither Accent Strip -->
+      <rect x="508" y="256" width="304" height="14" rx="2" fill="url(#bayer-strip)" stroke="#22222C" stroke-width="0.8"/>
+    </g>
+
+    <!-- Crisp Outer Border -->
+    <rect x="8" y="6" width="824" height="284" rx="10" ry="10" fill="none" stroke="#27272E" stroke-width="1.2"/>
+  </g>
+</svg>
