@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 186" width="680" height="186" role="img" aria-label="Ravil (hereexe) — Backend Engineer">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="680" height="186" rx="10" ry="10"/>
+    </clipPath>
+    <pattern id="bayer-strip" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2933"/>
+      <rect x="4" y="4" width="2" height="2" fill="#2A2933"/>
+      <rect x="4" y="0" width="2" height="2" fill="#16161B"/>
+      <rect x="0" y="4" width="2" height="2" fill="#16161B"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .hdr { font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #F2F0EA; }
+    .hdr-r { font-size: 12.5px; font-weight: 600; letter-spacing: 1.4px; fill: #B0ADBA; }
+    .lbl { font-size: 13px; font-weight: 600; fill: #8E8C99; }
+    .val { font-size: 15.5px; font-weight: 500; fill: #F2F0EA; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="680" height="186" fill="#0B0B0D"/>
+
+    <!-- Bayer Header Strip -->
+    <rect x="0" y="0" width="680" height="42" fill="url(#bayer-strip)"/>
+    <line x1="0" y1="42" x2="680" y2="42" stroke="#27272E" stroke-width="1"/>
+
+    <rect x="24" y="16" width="9" height="9" fill="#F2F0EA"/>
+    <text x="42" y="25" class="mono hdr">RAVIL // HEREEXE</text>
+    <text x="656" y="25" text-anchor="end" class="mono hdr-r">BACKEND ENGINEER</text>
+
+    <!-- Concise 3-row spec -->
+    <text x="24" y="80" class="mono lbl">STACK</text>
+    <text x="108" y="80" class="mono val">C# (.NET) · Go · Python · TS · PostgreSQL · Redis · Docker</text>
+    <line x1="24" y1="98" x2="656" y2="98" stroke="#1B1B22" stroke-width="1"/>
+
+    <text x="24" y="124" class="mono lbl">AI</text>
+    <text x="108" y="124" class="mono val">Claude Code · Codex · OpenCode</text>
+    <line x1="24" y1="142" x2="656" y2="142" stroke="#1B1B22" stroke-width="1"/>
+
+    <text x="24" y="168" class="mono lbl">EDU</text>
+    <text x="108" y="168" class="mono val">UrFU (FIIT) · T-Education Algorithms &amp; DS</text>
+  </g>
+
+  <rect x="0.6" y="0.6" width="678.8" height="184.8" rx="10" ry="10" fill="none" stroke="#27272E" stroke-width="1.2"/>
+</svg>

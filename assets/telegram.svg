@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" width="220" height="52" role="img" aria-label="Telegram">
   <defs>
     <pattern id="btn-dither" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
-      <rect x="3" y="3" width="2" height="2" fill="#2A2740"/>
+      <rect x="0" y="0" width="2" height="2" fill="#2A2933"/>
+      <rect x="3" y="3" width="2" height="2" fill="#2A2933"/>
     </pattern>
   </defs>
   <rect x="0.6" y="0.6" width="218.8" height="50.8" rx="8" fill="#0B0B0D" stroke="#27272E" stroke-width="1.2"/>
   <rect x="172" y="4" width="43" height="44" rx="5" fill="url(#btn-dither)"/>
-  <g transform="translate(18, 17)" fill="#A79BFF">
+  <g transform="translate(18, 17)" fill="#F2F0EA">
     <path d="M9 0a9 9 0 1 0 0 18A9 9 0 0 0 9 0zm4.42 6.15-1.48 6.97c-.11.49-.4.61-.81.38l-2.25-1.66-1.08 1.04c-.12.12-.22.22-.45.22l.16-2.29 4.17-3.77c.18-.16-.04-.25-.28-.09L6.29 10.2l-2.22-.69c-.48-.15-.49-.48.1-.71l8.67-3.34c.4-.15.75.09.58.69z"/>
   </g>
   <text x="48" y="31" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#F2F0EA">Telegram</text>
-  <text x="162" y="31" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#7C7A85">↗</text>
+  <text x="162" y="31" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#8E8C99">↗</text>
 </svg>

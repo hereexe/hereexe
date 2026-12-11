@@ -1,14 +1,10 @@
 <div align="center">
 
-  <img src="./assets/dither-hero.svg" alt="Ravil (hereexe) — Backend Engineer" width="100%" />
+  <img src="./assets/blackhole-dither.gif" alt="Gargantua — Bayer 8x8 Pixel Dithered Animation" width="100%" />
 
   <br/>
 
-  <img src="./assets/dither-stack.svg" alt="01 / Stack" width="100%" />
-
-  <br/>
-
-  <img src="./assets/dither-education.svg" alt="02 / Education" width="100%" />
+  <img src="./assets/profile-compact.svg" alt="Ravil (hereexe) — Backend Engineer" width="100%" />
 
   <br/>
 
