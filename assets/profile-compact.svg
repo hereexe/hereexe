@@ -1,35 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 152" width="680" height="152" role="img" aria-label="Ravil — backend engineer. Code: C#, .NET, Go, Python, TypeScript. Data: PostgreSQL, MongoDB, Redis. Tools: Docker, Claude Code, Codex.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 212" width="680" height="212" role="img" aria-label="Ravil (hereexe) — backend engineer. Code: C#, .NET, ASP.NET Core, Go, Python, TypeScript, JavaScript. Data: PostgreSQL, MongoDB, Redis. Tools: Docker, Git. AI: Claude Code, Codex, OpenCode. Education: Ural Federal University, FIIT; Algorithms and Data Structures by T-Education.">
   <defs>
-    <clipPath id="c"><rect width="680" height="152" rx="10"/></clipPath>
+    <clipPath id="c"><rect width="680" height="212" rx="10"/></clipPath>
     <pattern id="bayer" width="8" height="8" patternUnits="userSpaceOnUse">
-      <rect width="2" height="2" fill="#2A2933"/>
-      <rect x="4" y="4" width="2" height="2" fill="#2A2933"/>
-      <rect x="4" width="2" height="2" fill="#16161B"/>
-      <rect y="4" width="2" height="2" fill="#16161B"/>
+      <rect width="2" height="2" fill="#2B2350"/>
+      <rect x="4" y="4" width="2" height="2" fill="#2B2350"/>
+      <rect x="4" width="2" height="2" fill="#16122A"/>
+      <rect y="4" width="2" height="2" fill="#16122A"/>
     </pattern>
   </defs>
   <style>
     .m { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
-    .name { font-size: 14px; font-weight: 700; letter-spacing: 1.6px; fill: #F2F0EA; }
-    .role { font-size: 12.5px; font-weight: 600; letter-spacing: 1.4px; fill: #D97757; }
-    .k { font-size: 12.5px; font-weight: 600; letter-spacing: 1px; fill: #8E8C99; }
-    .v { font-size: 15px; font-weight: 500; fill: #F2F0EA; }
-    .d { fill: #5C5A66; }
+    .name { font-size: 14px; font-weight: 700; letter-spacing: 1.6px; fill: #EDE8FF; }
+    .role { font-size: 12.5px; font-weight: 600; letter-spacing: 1.4px; fill: #9B7CFF; }
+    .k { font-size: 12.5px; font-weight: 600; letter-spacing: 1px; fill: #7E70B8; }
+    .v { font-size: 15px; font-weight: 500; fill: #EDE8FF; }
+    .d { fill: #4E4380; }
   </style>
   <g clip-path="url(#c)">
-    <rect width="680" height="152" fill="#0B0B0D"/>
+    <rect width="680" height="212" fill="#0A0910"/>
     <rect width="680" height="40" fill="url(#bayer)"/>
-    <line y1="40" x2="680" y2="40" stroke="#27272E"/>
-    <rect x="24" y="16" width="8" height="8" fill="#D97757"/>
-    <text x="42" y="25" class="m name">RAVIL</text>
-    <text x="656" y="25" text-anchor="end" class="m role">BACKEND ENGINEER · URFU</text>
+    <line y1="40" x2="680" y2="40" stroke="#2A2347"/>
+    <rect x="24" y="16" width="8" height="8" fill="#9B7CFF"/>
+    <text x="42" y="25" class="m name">RAVIL // HEREEXE</text>
+    <text x="656" y="25" text-anchor="end" class="m role">BACKEND ENGINEER</text>
 
-    <text x="24" y="74" class="m k">CODE</text>
-    <text x="104" y="74" class="m v">C# <tspan class="d">·</tspan> .NET <tspan class="d">·</tspan> Go <tspan class="d">·</tspan> Python <tspan class="d">·</tspan> TypeScript</text>
+    <text x="24" y="72" class="m k">CODE</text>
+    <text x="104" y="72" class="m v">C# <tspan class="d">·</tspan> .NET <tspan class="d">·</tspan> ASP.NET Core <tspan class="d">·</tspan> Go <tspan class="d">·</tspan> Python <tspan class="d">·</tspan> TS <tspan class="d">·</tspan> JS</text>
+    <line x1="24" y1="84" x2="656" y2="84" stroke="#1A1630"/>
     <text x="24" y="104" class="m k">DATA</text>
     <text x="104" y="104" class="m v">PostgreSQL <tspan class="d">·</tspan> MongoDB <tspan class="d">·</tspan> Redis</text>
-    <text x="24" y="134" class="m k">TOOLS</text>
-    <text x="104" y="134" class="m v">Docker <tspan class="d">·</tspan> Claude Code <tspan class="d">·</tspan> Codex</text>
+    <line x1="24" y1="116" x2="656" y2="116" stroke="#1A1630"/>
+    <text x="24" y="136" class="m k">TOOLS</text>
+    <text x="104" y="136" class="m v">Docker <tspan class="d">·</tspan> Git</text>
+    <line x1="24" y1="148" x2="656" y2="148" stroke="#1A1630"/>
+    <text x="24" y="168" class="m k">AI</text>
+    <text x="104" y="168" class="m v">Claude Code <tspan class="d">·</tspan> Codex <tspan class="d">·</tspan> OpenCode</text>
+    <line x1="24" y1="180" x2="656" y2="180" stroke="#1A1630"/>
+    <text x="24" y="200" class="m k">EDU</text>
+    <text x="104" y="200" class="m v">UrFU — FIIT <tspan class="d">·</tspan> Algorithms &amp; DS by T-Education</text>
   </g>
-  <rect x="0.6" y="0.6" width="678.8" height="150.8" rx="10" fill="none" stroke="#27272E" stroke-width="1.2"/>
+  <rect x="0.6" y="0.6" width="678.8" height="210.8" rx="10" fill="none" stroke="#2A2347" stroke-width="1.2"/>
 </svg>

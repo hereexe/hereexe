@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44" role="img" aria-label="Telegram">
-  <rect x="0.6" y="0.6" width="218.8" height="42.8" rx="8" fill="#0B0B0D" stroke="#27272E" stroke-width="1.2"/>
-  <g transform="translate(62.4, 13)" fill="#D97757"><path d="M9 0a9 9 0 1 0 0 18A9 9 0 0 0 9 0zm4.42 6.15-1.48 6.97c-.11.49-.4.61-.81.38l-2.25-1.66-1.08 1.04c-.12.12-.22.22-.45.22l.16-2.29 4.17-3.77c.18-.16-.04-.25-.28-.09L6.29 10.2l-2.22-.69c-.48-.15-.49-.48.1-.71l8.67-3.34c.4-.15.75.09.58.69z"/></g>
-  <text x="90.4" y="27" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#F2F0EA">Telegram</text>
+  <rect x="0.6" y="0.6" width="218.8" height="42.8" rx="8" fill="#0A0910" stroke="#2A2347" stroke-width="1.2"/>
+  <g transform="translate(62.4, 13)" fill="#9B7CFF"><path d="M9 0a9 9 0 1 0 0 18A9 9 0 0 0 9 0zm4.42 6.15-1.48 6.97c-.11.49-.4.61-.81.38l-2.25-1.66-1.08 1.04c-.12.12-.22.22-.45.22l.16-2.29 4.17-3.77c.18-.16-.04-.25-.28-.09L6.29 10.2l-2.22-.69c-.48-.15-.49-.48.1-.71l8.67-3.34c.4-.15.75.09.58.69z"/></g>
+  <text x="90.4" y="27" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#EDE8FF">Telegram</text>
 </svg>
