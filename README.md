@@ -4,7 +4,11 @@
 
   <br/>
 
-  <img src="./assets/dither-spec.svg" alt="Stack & Education" width="100%" />
+  <img src="./assets/dither-stack.svg" alt="01 / Stack" width="100%" />
+
+  <br/>
+
+  <img src="./assets/dither-education.svg" alt="02 / Education" width="100%" />
 
   <br/>
 

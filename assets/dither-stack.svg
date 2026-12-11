@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 316" width="640" height="316" role="img" aria-label="01 / Stack">
+  <defs>
+    <clipPath id="stack-clip">
+      <rect x="0" y="0" width="640" height="316" rx="10" ry="10"/>
+    </clipPath>
+    <pattern id="bayer-strip" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#2A2740"/>
+      <rect x="4" y="4" width="2" height="2" fill="#2A2740"/>
+      <rect x="4" y="0" width="2" height="2" fill="#181724"/>
+      <rect x="0" y="4" width="2" height="2" fill="#181724"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .hdr { font-size: 13px; font-weight: 700; letter-spacing: 2px; fill: #B8B6C2; }
+    .lbl { font-size: 13.5px; font-weight: 600; fill: #A79BFF; }
+    .val { font-size: 16.5px; font-weight: 500; fill: #F2F0EA; }
+  </style>
+
+  <g clip-path="url(#stack-clip)">
+    <rect x="0" y="0" width="640" height="316" fill="#0B0B0D"/>
+
+    <!-- Header Band -->
+    <rect x="0" y="0" width="640" height="44" fill="url(#bayer-strip)"/>
+    <line x1="0" y1="44" x2="640" y2="44" stroke="#27272E" stroke-width="1"/>
+    <rect x="24" y="17" width="10" height="10" fill="#5B4DF0"/>
+    <text x="44" y="26.5" class="mono hdr">01 / STACK</text>
+
+    <!-- Rows -->
+    <text x="24" y="84" class="mono lbl">LANGUAGES</text>
+    <text x="176" y="84" class="mono val">C# · Go · Python · TypeScript · JS</text>
+    <line x1="24" y1="104" x2="616" y2="104" stroke="#1A1A22" stroke-width="1"/>
+
+    <text x="24" y="136" class="mono lbl">FRAMEWORKS</text>
+    <text x="176" y="136" class="mono val">.NET · ASP.NET Core</text>
+    <line x1="24" y1="156" x2="616" y2="156" stroke="#1A1A22" stroke-width="1"/>
+
+    <text x="24" y="188" class="mono lbl">DATABASES</text>
+    <text x="176" y="188" class="mono val">PostgreSQL · MongoDB · Redis</text>
+    <line x1="24" y1="208" x2="616" y2="208" stroke="#1A1A22" stroke-width="1"/>
+
+    <text x="24" y="240" class="mono lbl">AI TOOLING</text>
+    <text x="176" y="240" class="mono val">Claude Code · Codex · OpenCode</text>
+    <line x1="24" y1="260" x2="616" y2="260" stroke="#1A1A22" stroke-width="1"/>
+
+    <text x="24" y="292" class="mono lbl">TOOLS</text>
+    <text x="176" y="292" class="mono val">Docker · Git</text>
+  </g>
+
+  <rect x="0.6" y="0.6" width="638.8" height="314.8" rx="10" ry="10" fill="none" stroke="#27272E" stroke-width="1.2"/>
+</svg>
